@@ -1,0 +1,11 @@
+/GloVe
+/make-4.4
+
+# all zip files
+*.zip
+
+# all bin files
+*.bin.gz
+*.bin
+
+/chatbot2
